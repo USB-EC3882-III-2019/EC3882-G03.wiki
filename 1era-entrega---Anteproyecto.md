@@ -7,5 +7,20 @@
  - Procesar la señal analógica en el micro-controlador
  - Recibir y graficar la entrada serial en la interfaz gráfica para poder observar las señales
 
+### Materiales
+ - MC9S08QE128: Micro-Controlador junto con la plataforma DEMOQE128. Viene junto con: Cable USB, Cable Serial
 
-
+  ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Micro-Controlador.jpg)
+ - Componentes
+      Bolsa 1. 
+           . Resistencia 4x15 KOhm 5%         . Capacitor  2x10 uF
+           . Resistencia 4x100 Ohm 2%         . Zener (x4)
+           . Resistencia 4x22 KOhm 5%         . HD74SO4P
+           . LM324
+  ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Componentes%201.jpg)
+      Bolsa 2.
+           . LED Verde                        . Capacitor  100uF
+           . Diodo N5819                      . Capacitor   10uF 50V
+           . Resistencia 330   Ohm 5%         . LM294OCT
+           . Resistencia
+   ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Componentes%202.jpg)
