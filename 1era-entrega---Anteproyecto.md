@@ -37,7 +37,9 @@ Para el montaje del osciloscopio se presenta el siguiente diagrama
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Diagrama.JPG)
 
+### Sistema de adquisición de señales
 
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Sistema%20de%20adquisicion%20de%20se%C3%B1ales.JPG)
 
 ### Firmware inicial
 
