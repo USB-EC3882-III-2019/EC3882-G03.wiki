@@ -30,3 +30,5 @@
            - LM294OCT
            - Resistencia
    ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Componentes%202.jpg)
+### Firmware inicial
+    -Para familiarizarse con el microcontrolador DEMOQE 
