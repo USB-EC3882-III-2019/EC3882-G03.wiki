@@ -30,6 +30,9 @@
            - LM294OCT
            - Resistencia
    ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Componentes%202.jpg)
+
 ### Firmware inicial
-    Para familiarizarse con el microcontrolador DEMOQE realizamos un codigo prueba en el Codewarrior, donde en este caso realizamos un codigo simple en donde un led (especificamente el puerto PTC0) se prende y apaga al presionar un boton (puerto PTA2) y el led siguiente (PTC1) tiene intervalos de apagado y prendido
-    [Firmware](https://github.com/USB-EC3882-III-2019/EC3882-G03/tree/master/firmware/Anteproyecto%201)
+
+Para familiarizarse con el microcontrolador DEMOQE realizamos un codigo prueba en el Codewarrior, donde en este caso realizamos un codigo simple en donde un led (especificamente el puerto PTC0) se prende y apaga al presionar un boton (puerto PTA2) y el led siguiente (PTC1) tiene intervalos de apagado y prendido
+
+[Firmware](https://github.com/USB-EC3882-III-2019/EC3882-G03/tree/master/firmware/Anteproyecto%201)
