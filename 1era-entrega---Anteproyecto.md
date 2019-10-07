@@ -12,21 +12,36 @@
 
   ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Micro-Controlador.jpg)
  - Componentes
-      - Bolsa 1. 
-           - Resistencia 4x15 KOhm 5%      
+      - Bolsa 1. (Con sus las mediciones de las resistencias, se colocan de arriba hacia abajo en el protoboard para no confundir unos con los otro):
+           - Resistencia 4x15 KOhm 5% 
+             - 15,95 KOhm
+             - 15,8 KOhm
+             - 15,94 KOhm
+             - 16 KOhm    
            - Capacitor  2x10 uF
-           - Resistencia 4x100 Ohm 2%         
+           - Resistencia 4x200 Ohm 1%  
+             - 21,4 KOhm
+             - 22 KOhm
+             - 22 KOhm
+             - 22 KOhm        
            - Zener (x4)
-           - Resistencia 4x22 KOhm 5%         
+           - Resistencia 4x22 KOhm 5%   
+             - 200 Ohm
+             - 200 Ohm
+             - 201 Ohm
+             - 200 Ohm       
            - HD74SO4P
            - LM324
+         
+
   ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Componentes%201.jpg)
       - Bolsa 2.
            - LED Verde                       
            - Capacitor  100uF
            - Diodo N5819                    
            - Capacitor   10uF 50V
-           - Resistencia 330   Ohm 5%        
+           - Resistencia 330   Ohm 5% 
+             -Medidad : 326 Ohm       
            - LM294OCT
            - Resistencia
    ![](https://raw.githubusercontent.com/USB-EC3882-III-2019/EC3882-G03/master/docs/Componentes%202.jpg)
@@ -46,3 +61,6 @@ Para el montaje del osciloscopio se presenta el siguiente diagrama
 Para familiarizarse con el microcontrolador DEMOQE realizamos un codigo prueba en el Codewarrior, donde en este caso realizamos un codigo simple en donde un led (especificamente el puerto PTC0) se prende y apaga al presionar un boton (puerto PTA2) y el led siguiente (PTC1) tiene intervalos de apagado y prendido
 
 [Firmware](https://github.com/USB-EC3882-III-2019/EC3882-G03/tree/master/firmware/Anteproyecto%201)
+
+## Sistema de acondicionamiento de canales
+El montaje a realizar consta de cuatro canales: dos analógicos y dos digitales.
