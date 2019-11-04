@@ -112,7 +112,7 @@ B[2] |= Valor[0]
 
 Para los bytes  **B[3]** y **B[4]** se realizaran las mismas operaciones, utilizando Valor2.
 
-###Codificación del Demoqe
+### Codificación del Demoqe
 
 Variables utilizadas:
 -	**Medir:** Esta variable representa nuestro flag, la cual limitará al micro-controlador a medir con una frecuencia de 2Khz (es decir, cada 500us). En el evento del temporizador esta variable valdra 1 cada vez que pasen 500us, mientras que dentro del código en general, una vez activada la flag y luego de medir las señales, esta variable se ajustara en 0 nuevamente.
@@ -129,7 +129,7 @@ Variables utilizadas:
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/event.jpg)
 
-##Segunda Parte: Interfaz Gráfica
+## Segunda Parte: Interfaz Gráfica
 
 La segunda parte del proyecto consiste en captar la señal enviada por el micro-controlador a través de comunicación serial y procesarla de tal forma de poder observar el funcionamiento de un osciloscopio digital. Para esta interfaz gráfica utilizamos el programa Processing 3.0.
 
