@@ -90,5 +90,5 @@ Los valores del ultrasonido estan divididos por escalas, y dependiendo de donde 
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/void%20acel2.JPG)
 
-No hace falta interfaz gráfica para este proyecto, ya que es puramente musical.3
+No hace falta interfaz gráfica para este proyecto, ya que es puramente musical.
 
