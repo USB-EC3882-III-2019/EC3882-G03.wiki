@@ -90,7 +90,7 @@ Los valores del ultrasonido estan divididos por escalas, y dependiendo de donde 
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/void%20acel2.JPG)
 
-## Conclusiones
+## Resultados
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/IMG_20191209_124903.jpg)
 
@@ -100,3 +100,9 @@ Los valores del ultrasonido estan divididos por escalas, y dependiendo de donde 
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/IMG_20191209_124924.jpg)
 
+## Conclusión
+
+El proyecto fue satisfactorio, tuvimos aprendizaje del funcionamiento de los sensores, asi como mayor conocimiento del sistema micro-controlador DEMOQE. Dichos conocimientos seran de utilidad para futuros proyectos. Gracias por pasar por nuestra GIT HUB.
+
+Julio Barrios 14-10078
+Jacobo Rosales 14-10982
