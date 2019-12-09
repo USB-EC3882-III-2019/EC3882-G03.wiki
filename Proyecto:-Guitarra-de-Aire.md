@@ -30,8 +30,24 @@ La función del ultrasonido dentro de la guitarra de aire es hacer colisionar nu
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Ultrasonido.jpg)
 
-##Circuito
 
 ##Codificación en CodeWarrior
+Para la codificación de este código se utilizó la misma base que en el osciloscopio: 
+- En primer lugar para poder medir el valor del acelerometro, utilizamos el ADC de 12-bits que se uso en el proyecto anterior, y se define una variable "valor", un arreglo de 2 caracteres, para captar este valor.
++ insertar foto del ADC+
+
+- Para el ultrasonido se definieron dos componentes: un pulso PWMN, el cual emite un pulso cada 50ms al Trigger. Con esta onda el ultrasonido podrá enviar una señal que sera recibida por el segundo componente, Capture, el cual tomara la anchura del dicha señal recibida, y la convertira a un valor de 10 bits, que sera guardado en otro arreglo de caracteres, definido como capture.
+- Se define también un botón del DEMOQE para cambiar el tipo de guitarra a sonar, entre acústica o eléctrica. Para esto se define un bit D dentro del empaquetado que, al valer 1 la guitarra a sonar es eléctrica, y  al valer 0 es la acústica.
+-Estos valores serán empaquetados y enviados por puerto serial al processing, lugar donde se realizará la segunda parte de este proyecto.
+
+### Empaquetado 
+
+Para el empaquetado de este proyecto se utiliza un protocolo muy similar al pasado.
+
+Donde X son los bits correspondientes al ADC, Y son los bits de la funcion capture y D el bit del botón.
 
 ##Processing
+
+###Desempaquetado
+
+##Conclusion
