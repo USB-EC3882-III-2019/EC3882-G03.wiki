@@ -100,6 +100,8 @@ Los valores del ultrasonido estan divididos por escalas, y dependiendo de donde 
 
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/IMG_20191209_124924.jpg)
 
+[Descargar video del funcionamiento del acelerometro y ultrasonido](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/VID_20920205_222346_621.mp4)
+
 ## Conclusión
 
 El proyecto fue satisfactorio, tuvimos aprendizaje del funcionamiento de los sensores, asi como mayor conocimiento del sistema micro-controlador DEMOQE. Dichos conocimientos seran de utilidad para futuros proyectos. Gracias por pasar por nuestra GIT HUB.
