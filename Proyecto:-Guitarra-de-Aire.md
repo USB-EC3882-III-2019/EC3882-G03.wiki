@@ -83,7 +83,11 @@ Los sonidos a emplear para cada guitarra corresponden a dos canciones definidas:
  El booleano j, cuando valga 0, colocaremos los sonidos del bajo. En cambio cuando valga 16, colocamos la guitarra eléctrica.
 Los valores del ultrasonido estan divididos por escalas, y dependiendo de donde este localizado, se reproducira uno de los 5 sonidos asociados a cada guitarra.
  De la variable ACEL, a partir de un valor estimado (para nuestro caso, 1900), el programa va a emitir el sonido de la guitarra.
+
+
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/void%20acel1.JPG)
+
+
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/void%20acel2.JPG)
 
 No hace falta interfaz gráfica para este proyecto, ya que es puramente musical.3
