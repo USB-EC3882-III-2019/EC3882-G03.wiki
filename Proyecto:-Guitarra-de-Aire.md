@@ -57,12 +57,17 @@ La codificación de processing esta segmentado en tres secciones: Asignación de
 
 Los sonidos a emplear para cada guitarra corresponden a dos canciones definidas:
  - Para el bajo, se definieron 5 tonos de la canción Seven Nation Army - The White Stripes. 
- - Para la guitarra eléctrica, se definen 5 tonos de la canción  
+ - Para la guitarra eléctrica, se definen 5 tonos de la canción Smoke in the World
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/Soundfile%201.JPG)
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/Soundfile%202.JPG)
 
 ### Desempaquetado
  - Asignamos los 12 bits del Canal ADC en una variable ACEL, que representa los valores del acelerometro
  - El bit del boton lo colocamos en un booleano j, que será el que permita cambiar entre el bajo y la guitarra eléctrica.
  - los bits Y son asignados al Ultrasonido, que medira la salida obtenida por el sensor.
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/Desempaquetado%20Guitarra%20aire.JPG)
 
 ### Procedimiento
  El booleano j, cuando valga 0, colocaremos los sonidos del bajo. En cambio cuando valga 16, colocamos la guitarra eléctrica.
