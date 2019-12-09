@@ -46,9 +46,9 @@ Para la codificación de este código se utilizó la misma base que en el oscilo
 Para el empaquetado de este proyecto se utiliza un protocolo muy similar al pasado.
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Empaquetado.png)
 Donde:
- X son los bits correspondientes al ADC.
- Y son los bits de la funcion capture.
- D el bit del botón.
+ - X son los bits correspondientes al ADC.
+ - Y son los bits de la funcion capture.
+ - D el bit del botón.
 
 ## Processing
 
