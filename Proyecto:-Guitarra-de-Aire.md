@@ -5,11 +5,11 @@
 
  * Diseñar una guitarra utilizando sensores, en específico un acelerómetro y un ultrasonido.
  * Crear un programa en Processing donde se pueda escuchar los diferentes acordes de una guitarra.
- * Utilizar el Micro-Controlador para cambiar entre una guitarra acústica y una eléctrica.
+ * Utilizar el Micro-Controlador para cambiar entre un bajo y una eléctrica.
 
 ## Introducción
 
-Una guitarra de Aire es un dispositivo que simula la función del instrumento pero sin tenerlo físicamente, es decir, a partir de ciertos componentes electrónicos se puede recrear el sonido que emite una guitarra acústica o eléctrica. 
+Una guitarra de Aire es un dispositivo que simula la función del instrumento pero sin tenerlo físicamente, es decir, a partir de ciertos componentes electrónicos se puede recrear el sonido que emite una guitarra eléctrica o un bajo. 
 
 ### Diseño de la guitarra
 
@@ -38,7 +38,7 @@ Para la codificación de este código se utilizó la misma base que en el oscilo
 + insertar foto del ADC+
 
 - Para el ultrasonido se definieron dos componentes: un pulso PWMN, el cual emite un pulso cada 50ms al Trigger. Con esta onda el ultrasonido podrá enviar una señal que sera recibida por el segundo componente, Capture, el cual tomara la anchura del dicha señal recibida, y la convertira a un valor de 10 bits, que sera guardado en otro arreglo de caracteres, definido como capture.
-- Se define también un botón del DEMOQE para cambiar el tipo de guitarra a sonar, entre acústica o eléctrica. Para esto se define un bit D dentro del empaquetado que, al valer 1 la guitarra a sonar es eléctrica, y  al valer 0 es la acústica.
+- Se define también un botón del DEMOQE para cambiar el tipo de guitarra a sonar, entre el bajo o la guitarra eléctrica. Para esto se define un KBI, que al ser utilizado, cambiará el valor del bit boton.
 -Estos valores serán empaquetados y enviados por puerto serial al processing, lugar donde se realizará la segunda parte de este proyecto.
 
 ### Empaquetado 
@@ -51,7 +51,23 @@ Donde:
  - D el bit del botón.
 
 ## Processing
+La codificación de processing esta segmentado en tres secciones: Asignación de los sonidos, Desempaquetado y lectura de las señales correspondientes al ultrasonido y acelerómetro.
+
+### Asignación de los sonidos
+
+Los sonidos a emplear para cada guitarra corresponden a dos canciones definidas:
+ - Para el bajo, se definieron 5 tonos de la canción Seven Nation Army - The White Stripes. 
+ - Para la guitarra eléctrica, se definen 5 tonos de la canción  
 
 ### Desempaquetado
+ - Asignamos los 12 bits del Canal ADC en una variable ACEL, que representa los valores del acelerometro
+ - El bit del boton lo colocamos en un booleano j, que será el que permita cambiar entre el bajo y la guitarra eléctrica.
+ - los bits Y son asignados al Ultrasonido, que medira la salida obtenida por el sensor.
 
-## Conclusion
+### Procedimiento
+ El booleano j, cuando valga 0, colocaremos los sonidos del bajo. En cambio cuando valga 16, colocamos la guitarra eléctrica.
+Los valores del ultrasonido estan divididos por escalas, y dependiendo de donde este localizado, se reproducira uno de los 5 sonidos asociados a cada guitarra.
+ De la variable ACEL, a partir de un valor estimado (para nuestro caso, 1900), el programa va a emitir el sonido de la guitarra.
+
+No hace falta interfaz gráfica para este proyecto, ya que es puramente musical.3
+
