@@ -8,8 +8,9 @@
 
 ## Introducción
 
-    Una guitarra de Aire es un dispositivo que simula la función del instrumento pero sin tenerlo físicamente, es decir, a partir de ciertos componentes electrónicos se puede recrear el sonido que emite una guitarra acústica o eléctrica. 
+Una guitarra de Aire es un dispositivo que simula la función del instrumento pero sin tenerlo físicamente, es decir, a partir de ciertos componentes electrónicos se puede recrear el sonido que emite una guitarra acústica o eléctrica. 
 
+![](docs/Introduccion.png)
 
 ### Diseño de la guitarra
 
