@@ -35,11 +35,19 @@ La función del ultrasonido dentro de la guitarra de aire es hacer colisionar nu
 ## Codificación en CodeWarrior
 Para la codificación de este código se utilizó la misma base que en el osciloscopio: 
 - En primer lugar para poder medir el valor del acelerometro, utilizamos el ADC de 12-bits que se uso en el proyecto anterior, y se define una variable "valor", un arreglo de 2 caracteres, para captar este valor.
-+ insertar foto del ADC+
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/main%20CW.JPG)
 
 - Para el ultrasonido se definieron dos componentes: un pulso PWMN, el cual emite un pulso cada 50ms al Trigger. Con esta onda el ultrasonido podrá enviar una señal que sera recibida por el segundo componente, Capture, el cual tomara la anchura del dicha señal recibida, y la convertira a un valor de 10 bits, que sera guardado en otro arreglo de caracteres, definido como capture.
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/PWM%20Caracteristicas.JPG)
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/void%20capture.JPG)
+
 - Se define también un botón del DEMOQE para cambiar el tipo de guitarra a sonar, entre el bajo o la guitarra eléctrica. Para esto se define un KBI, que al ser utilizado, cambiará el valor del bit boton.
 -Estos valores serán empaquetados y enviados por puerto serial al processing, lugar donde se realizará la segunda parte de este proyecto.
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/KBI%20event.JPG)
 
 ### Empaquetado 
 
@@ -49,6 +57,8 @@ Donde:
  - X son los bits correspondientes al ADC.
  - Y son los bits de la funcion capture.
  - D el bit del botón.
+
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/empaquetado%20CW.JPG)
 
 ## Processing
 La codificación de processing esta segmentado en tres secciones: Asignación de los sonidos, Desempaquetado y lectura de las señales correspondientes al ultrasonido y acelerómetro.
@@ -73,6 +83,8 @@ Los sonidos a emplear para cada guitarra corresponden a dos canciones definidas:
  El booleano j, cuando valga 0, colocaremos los sonidos del bajo. En cambio cuando valga 16, colocamos la guitarra eléctrica.
 Los valores del ultrasonido estan divididos por escalas, y dependiendo de donde este localizado, se reproducira uno de los 5 sonidos asociados a cada guitarra.
  De la variable ACEL, a partir de un valor estimado (para nuestro caso, 1900), el programa va a emitir el sonido de la guitarra.
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/void%20acel1.JPG)
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Guitarra/void%20acel2.JPG)
 
 No hace falta interfaz gráfica para este proyecto, ya que es puramente musical.3
 
