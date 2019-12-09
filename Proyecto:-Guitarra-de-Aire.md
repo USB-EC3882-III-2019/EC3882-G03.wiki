@@ -1,6 +1,7 @@
 # Proyecto: Guitarra de Aire
 
-##Objetivos
+ ## Objetivos
+
 
  * Diseñar una guitarra utilizando sensores, en específico un acelerómetro y un ultrasonido.
  * Crear un programa en Processing donde se pueda escuchar los diferentes acordes de una guitarra.
@@ -31,7 +32,7 @@ La función del ultrasonido dentro de la guitarra de aire es hacer colisionar nu
 ![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Ultrasonido.jpg)
 
 
-##Codificación en CodeWarrior
+## Codificación en CodeWarrior
 Para la codificación de este código se utilizó la misma base que en el osciloscopio: 
 - En primer lugar para poder medir el valor del acelerometro, utilizamos el ADC de 12-bits que se uso en el proyecto anterior, y se define una variable "valor", un arreglo de 2 caracteres, para captar este valor.
 + insertar foto del ADC+
@@ -43,11 +44,14 @@ Para la codificación de este código se utilizó la misma base que en el oscilo
 ### Empaquetado 
 
 Para el empaquetado de este proyecto se utiliza un protocolo muy similar al pasado.
+![](https://github.com/USB-EC3882-III-2019/EC3882-G03/blob/master/docs/Empaquetado.png)
+Donde:
+ X son los bits correspondientes al ADC.
+ Y son los bits de la funcion capture.
+ D el bit del botón.
 
-Donde X son los bits correspondientes al ADC, Y son los bits de la funcion capture y D el bit del botón.
+## Processing
 
-##Processing
+### Desempaquetado
 
-###Desempaquetado
-
-##Conclusion
+## Conclusion
